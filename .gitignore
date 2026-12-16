@@ -1,0 +1,22 @@
+# Dependencias y builds de las apps (Rayfin / Node)
+node_modules/
+dist/
+.rayfin/
+*.log
+
+# Secretos
+.env
+.env.*
+!.env.example
+
+# Power BI (PBIP): ajustes locales y caché de datos
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Binarios grandes: guarda los informes como PBIP en lugar de .pbix
+*.pbix
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store

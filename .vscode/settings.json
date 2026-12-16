@@ -1,0 +1,14 @@
+{
+  "files.exclude": {
+    "**/node_modules": true,
+    "**/dist": true
+  },
+  "files.associations": {
+    "*.tmdl": "tmdl",
+    "*.dax": "dax"
+  },
+  "github.copilot.chat.codeGeneration.useInstructionFiles": true,
+  "git.autofetch": true,
+  "git.confirmSync": false,
+  "editor.formatOnSave": true
+}
