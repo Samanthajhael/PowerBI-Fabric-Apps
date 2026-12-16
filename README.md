@@ -20,7 +20,9 @@ Informe vs. App: un **informe** sirve para leer y analizar; una **App** da una e
 ├── modelos/                 ← modelos semánticos guardados como proyecto PBIP (texto, versionable)
 ├── docs/
 │   ├── 01-guia-paso-a-paso.md   ← empieza aquí
-│   └── 02-copilot-free.md       ← cómo exprimir GitHub Copilot Free
+│   ├── 02-copilot-free.md       ← cómo exprimir GitHub Copilot Free
+│   ├── 03-plan-90-dias.md       ← plan de analista a arquitecta de datos
+│   └── adr/                     ← decisiones de arquitectura (una por archivo)
 ├── .github/copilot-instructions.md  ← contexto que Copilot lee en cada chat
 └── .vscode/                 ← extensiones y ajustes recomendados
 ```
