@@ -27,6 +27,12 @@ Informe vs. App: un **informe** sirve para leer y analizar; una **App** da una e
 └── .vscode/                 ← extensiones y ajustes recomendados
 ```
 
+## Proyectos
+
+| App | Modelo | Repositorio | Estado |
+|---|---|---|---|
+| **ventas-video-app**: Ventas · Resumen ejecutivo (KPI, evolución mensual, categorías, top 10, filtros fecha/región) | Ventas-video | [Power_bi_for_app_Proyect](https://github.com/Samanthajhael/Power_bi_for_app_Proyect) (privado) | Vista previa local ✔ · Números validados ✔ · Sin publicar |
+
 ## Empezar
 
 1. Lee [docs/01-guia-paso-a-paso.md](docs/01-guia-paso-a-paso.md).
